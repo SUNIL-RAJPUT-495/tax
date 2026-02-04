@@ -82,11 +82,11 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3 text-background/70 text-sm">
                 <Phone className="w-4 h-4 text-accent" />
-                +91 98765 43210
+                +91 99999999999
               </li>
               <li className="flex items-start gap-3 text-background/70 text-sm">
                 <MapPin className="w-4 h-4 text-accent mt-0.5" />
-                <span>123 Business Hub, Sector 5<br />Gurugram, Haryana 122001</span>
+                <span>123 Business Hub, Sector 5<br />Jaipur </span>
               </li>
             </ul>
           </div>
